@@ -1,0 +1,7 @@
+{
+  "deno.enablePaths": ["supabase/functions"],
+  "files.exclude": { "**/.DS_Store": true },
+  "search.exclude": { "js/modelos-padrao.js": true },
+  "editor.tabSize": 2,
+  "liveServer.settings.root": "/"
+}

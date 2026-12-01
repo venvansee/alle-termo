@@ -1,0 +1,11 @@
+# Alle Termos — Configuração do Supabase CLI (projeto alle-termos, região São Paulo)
+project_id = "qxxmugkuenukbhgisnig"
+
+[functions.cadastro]
+verify_jwt = false   # pública: é a tela "Criar conta"
+
+[functions.admin-usuarios]
+verify_jwt = true
+
+[functions.extrair]
+verify_jwt = true

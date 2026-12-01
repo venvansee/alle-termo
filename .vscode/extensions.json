@@ -1,0 +1,8 @@
+{
+  "recommendations": [
+    "ritwickdey.liveserver",
+    "denoland.vscode-deno",
+    "supabase.vscode-supabase-extension",
+    "ms-python.python"
+  ]
+}
